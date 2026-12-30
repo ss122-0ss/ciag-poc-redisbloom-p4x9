@@ -1,0 +1,9 @@
+name: Pack caller
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+jobs:
+  call:
+    uses: ./.github/workflows/flow-pack.yml
